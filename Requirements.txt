@@ -1,0 +1,12 @@
+OpenCV as cv2
+can easily installed by "pip install -m opencv-python"
+
+CustomTkinter
+can easily installed by "pip install customtkinter"
+
+pillow as PIL 
+can easily installed by "pip install pillow"
+
+numpy 
+can easily installed by "pip install numpy"
+
